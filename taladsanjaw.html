@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ตลาดศาลเจ้าโรงทอง | เที่ยวอ่างทอง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวอ่างทอง</h1>
+    <p>เมืองพระใหญ่ ศิลปวัฒนธรรม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>ตลาดศาลเจ้าโรงทอง</h1>
+        <p>📍ตลาดวิเศษชัยชาญ ตำบลศาลเจ้าโรงทอง อำเภอวิเศษชัยชาญ</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/LTb4zhZ9IAQ?si=mGZJ6lydZSTKkD5f"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <div class="detail-box">
+    <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+    <div class="detail-desc">
+        ตลาดศาลเจ้าโรงทอง ตั้งอยู่ในอำเภอวิเศษชัยชาญ จังหวัดอ่างทอง เป็นตลาดเก่าแก่ริมแม่น้ำน้อยที่มีประวัติศาสตร์ยาวนานกว่า 100 ปี โดดเด่นด้วยบรรยากาศย่านพาณิชย์โบราณที่ยังคงรักษาห้องแถวไม้และวิถีชีวิตดั้งเดิมเอาไว้ได้อย่างสมบูรณ์ จุดที่น่าสนใจคือ ศาลเจ้ากวนอู ซึ่งเป็นศูนย์กลางความเชื่อของชาวไทยเชื้อสายจีนในพื้นที่มาอย่างยาวนาน และยังเป็นแหล่งรวมของกินพื้นบ้านโดยเฉพาะ ขนมไทยโบราณ ที่หาทานยาก เช่น ขนมเกสรลำเจียก ขนมบ้าบิ่น และขนมไข่ที่ทำด้วยเตาถ่านแบบดั้งเดิม นักท่องเที่ยวสามารถเดินชมวิถีชุมชนผ่านตรอกซอกซอยที่ตกแต่งด้วยภาพวาดสตรีทอาร์ตสะท้อนเรื่องราวในอดีต ผสมผสานกับการแวะชิมอาหารในตลาดที่เปิดให้บริการเป็นประจำทุกวัน โดยเฉพาะในช่วงวันหยุดสุดสัปดาห์ที่จะมีร้านค้าคึกคักเป็นพิเศษ เหมาะสำหรับการเดินเที่ยวชมสถาปัตยกรรมเก่าและการเลือกซื้อของฝากที่มีเอกลักษณ์เฉพาะตัว
+    </div>
+</div>
+
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="taladsanjaw.jpg" class="gallery-img active">
+            <img src="taladsanjaw1.jpg" class="gallery-img">
+            <img src="taladsanjaw2.jpg" class="gallery-img">
+            <img src="taladsanjaw3.jpg" class="gallery-img">
+            <img src="taladsanjaw4.jpg" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=ตลาดศาลเจ้าโรงทอง&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    © 2026 เที่ยวอ่างทอง
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+
+</body>
+</html>

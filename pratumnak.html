@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>พระตำหนักคำหยาด | เที่ยวอ่างทอง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวอ่างทอง</h1>
+    <p>เมืองพระใหญ่ ศิลปวัฒนธรรม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>พระตำหนักคำหยาด</h1>
+        <p>📍ตำบลคำหยาด อำเภอโพธิ์ทอง</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/WF1BxWe-_Fc?si=z5as5aRG6XdlNeV_"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <div class="detail-box">
+    <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+    <div class="detail-desc">
+        พระตำหนักคำหยาด ตั้งอยู่ในเขตอำเภอโพธิ์ทอง จังหวัดอ่างทอง เป็นโบราณสถานที่มีความสำคัญทางประวัติศาสตร์ในฐานะที่ประทับของ ขุนหลวงหาวัด หรือพระเจ้าอุทุมพร พระมหากษัตริย์แห่งกรุงศรีอยุธยาที่ทรงสละราชสมบัติออกผนวชและเสด็จมาจำพรรษา ณ ที่แห่งนี้ ตัวอาคารโดดเด่นด้วยสถาปัตยกรรมแบบอยุธยาตอนปลาย ซึ่งเป็นอาคารก่ออิฐถือปูนทรงสี่เหลี่ยมผืนผ้าขนาดกว้าง 10 เมตร ยาว 20 เมตร แม้ในปัจจุบันจะเหลือเพียงผนังทั้งสี่ด้านและหน้าต่างฐานฐานบัวอ่อนช้อย แต่ยังคงปรากฏร่องรอยความประณีตของศิลปะโบราณ เช่น ลวดลายซุ้มประตูหน้าต่างทรงกูบและการย่อมุมไม้สิบสองที่ชัดเจน ผนังภายในมีร่องรอยของการเจาะช่องสำหรับวางตะเกียงรอบด้าน พื้นที่โดยรอบมีความเงียบสงบเนื่องจากตั้งอยู่ท่ามกลางทุ่งนาและอยู่นอกเขตชุมชนเมือง ทำให้สะท้อนภาพลักษณ์ของพระตำหนักกลางทุ่งที่ใช้เป็นที่พํานักปลีกวิเวกในอดีตได้อย่างชัดเจน ถือเป็นจุดที่นักท่องเที่ยวสายประวัติศาสตร์นิยมมาเยี่ยมชมเพื่อศึกษาโครงสร้างอาคารโบราณและการวางผังที่พักอาศัยของเชื้อพระวงศ์ในสมัยก่อน
+    </div>
+</div>
+
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="พระตำหนักคำหยาด.jpg" class="gallery-img active">
+            <img src="พระตำหนักคำหยาด1.jpg" class="gallery-img">
+            <img src="พระตำหนักคำหยาด2.jpg" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=พระตำหนักคำหยาด&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    © 2026 เที่ยวอ่างทอง
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+
+</body>
+</html>

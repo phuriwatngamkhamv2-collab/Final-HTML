@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>วัดม่วง | เที่ยวอ่างทอง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวอ่างทอง</h1>
+    <p>เมืองพระใหญ่ ศิลปวัฒนธรรม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>วัดม่วง</h1>
+        <p>📍อำเภอวิเศษชัยชาญ จังหวัดอ่างทอง</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/xsZn8-xT8Uo?si=8n5F-XDFeuckLEae"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <div class="detail-box">
+    <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+    <div class="detail-desc">
+            วัดม่วง จังหวัดอ่างทอง เป็นที่ประดิษฐาน "พระพุทธมหานวมินทรศากยมุนีศรีวิเศษชัยชาญ" หรือ "หลวงพ่อใหญ่" พระพุทธรูปปางมารวิชัยองค์ใหญ่ที่สุดในไทย หน้าตักกว้าง63เมตร สูง95เมตร บูรณะขึ้นใหม่โดยหลวงพ่อเกษม อาจารสุโภ ในปี พ.ศ. 2526 มีจุดเด่นคือการอธิษฐานจิตที่ปลายพระหัตถ์เพื่อขอพรด้านความก้าวหน้า อีกหนึ่งสถาปัตยกรรมสำคัญคือ พระอุโบสถล้อมรอบด้วยกลีบบัวสีชมพู ขนาดใหญ่ที่สุดในโลก และมี วิหารแก้ว ที่ตกแต่งด้วยกระจกทั้งหลัง ภายในประดิษฐานพระพุทธรูปเงินแท้และรูปปั้นเกจิอาจารย์จากทั่วประเทศ นอกจากนี้ยังมีพื้นที่จำลอง แดนนรก-สวรรค์ และแดนเทพเจ้าเพื่อเป็นแหล่งเรียนรู้ด้านคติธรรมผ่านรูปปั้นจำลองขนาดใหญ่ที่รวบรวมไว้มากที่สุดแห่งหนึ่ง การเดินทางตั้งอยู่ห่างจากตัวเมืองประมาณ 8 กิโลเมตร บนเส้นทางสายโพธิ์พระยา-ท่าเรือ ทั้งนี้เนื่องจากพื้นรอบองค์พระเป็นหินอ่อนที่สะสมความร้อน จึงควรเข้าชมในช่วงเช้าหรือเย็นระหว่างเวลา 06.00-18.00 น. เพื่อความสะดวกในการเดินเท้าสำรวจพื้นที่โดยรอบ
+    </div>
+</div>
+
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="watmuang4.jpg" class="gallery-img active">
+            <img src="watmuang2.jpg" class="gallery-img">
+            <img src="watmuang3.jpg" class="gallery-img">
+            <img src="watmuang6.jpg" class="gallery-img">
+
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=วัดม่วง+อ่างทอง&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    © 2026 เที่ยวอ่างทอง
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+
+</body>
+</html>

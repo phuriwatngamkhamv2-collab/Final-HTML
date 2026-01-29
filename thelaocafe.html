@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>The Lao Cafe AngThong | เที่ยวอ่างทอง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวอ่างทอง</h1>
+    <p>เมืองพระใหญ่ ศิลปวัฒนธรรม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>The Lao Cafe AngThong</h1>
+        <p>📍ตำบลหัวตะพาน อำเภอวิเศษชัยชาญ</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/V3cKR88xavo?si=QXfpJmN4mYEveqxI"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <div class="detail-box">
+    <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+    <div class="detail-desc">
+            The Lao Cafe AngThong (เดอะลาวคาเฟ่) ตั้งอยู่ที่อำเภอวิเศษชัยชาญ จังหวัดอ่างทอง เป็นคาเฟ่ยอดนิยมที่โดดเด่นด้วยทำเลที่ตั้ง ซึ่งสามารถมองเห็นวิวองค์พระใหญ่ของวัดม่วงได้อย่างชัดเจนท่ามกลางทุ่งนาสีเขียวขจีและบึงบัว บรรยากาศของร้านเน้นความผ่อนคลายด้วยสไตล์ธรรมชาติผสมผสานงานศิลปะและดนตรี โดยมักมีการแสดงดนตรีสดช่วยเพิ่มสุนทรียภาพในการพักผ่อน จุดเด่นที่สำคัญคือการใช้เมล็ดกาแฟคุณภาพที่ส่งตรงมาจากที่ราบสูงโบโลเวน ประเทศลาว ทำให้มีรสชาติกาแฟที่เป็นเอกลักษณ์ เมนูแนะนำมีทั้งเครื่องดื่มอย่างกาแฟดำน้ำมะพร้าวอ่อน ชากุหลาบฝรั่งเศส และเมนูอาหารคาวอย่างสเต็กลาวพอร์คช๊อบ รวมถึงขนมหวานอย่างฮันนี่โทสต์และคาราเมลแพนเค้ก ตัวร้านมีพื้นที่กว้างขวางแบ่งเป็นโซนในร่มและกลางแจ้ง พร้อมมุมถ่ายรูปที่จัดวางไว้อย่างลงตัวเพื่อรองรับนักท่องเที่ยวที่ต้องการมานั่งชิลชมวิวแลนด์มาร์คสำคัญของจังหวัดอ่างทอง เปิดให้บริการทุกวันตั้งแต่เวลาประมาณ 07.00 – 19.00 น. (เวลาอาจมีการปรับเปลี่ยนตามวันหยุด)
+    </div>
+</div>
+
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="The Lao Cafe AngThong1.jpg" class="gallery-img active">
+            <img src="The Lao Cafe AngThong2.jpg" class="gallery-img">
+            <img src="The Lao Cafe AngThong3.jpg" class="gallery-img">
+            <img src="The Lao Cafe AngThong4.jpg" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=The Lao Cafe AngThong&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    © 2026 เที่ยวอ่างทอง
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+
+</body>
+</html>

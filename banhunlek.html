@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>บ้านหุ่นเหล็ก | เที่ยวอ่างทอง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวอ่างทอง</h1>
+    <p>เมืองพระใหญ่ ศิลปวัฒนธรรม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>บ้านหุ่นเหล็ก</h1>
+        <p>📍ตำบลตลาดกรวด อำเภอเมืองอ่างทอง</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/CpgYQ3zLSgA?si=dMrmum7tBqu2su3n"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <div class="detail-box">
+    <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+    <div class="detail-desc">
+        บ้านหุ่นเหล็ก ตั้งอยู่ริมถนนสายเอเชียในอำเภอเมือง จังหวัดอ่างทอง เป็นสถานที่ท่องเที่ยวที่เกิดจากความคิดสร้างสรรค์ในการนำอะไหล่รถยนต์เก่าและเศษเหล็กเหลือใช้มาดัดแปลงให้เป็นผลงานศิลปะที่มีชีวิตชีวา ไฮไลต์สำคัญคือการสร้างสรรค์หุ่นยนต์ขนาดมหึมาและตัวละครจากภาพยนตร์ชื่อดังระดับโลก เช่น ทรานส์ฟอร์เมอร์ส อเวนเจอร์ส และสตาร์วอร์ส ที่มีความละเอียดและสมจริงสูง ผลงานที่นี่มีตั้งแต่ขนาดเล็กตั้งโต๊ะไปจนถึงหุ่นเหล็กที่มีความสูงหลายเมตรซึ่งสามารถขยับเขยื้อนและมีแสงไฟประกอบ ภายในพื้นที่จัดแบ่งเป็นสัดส่วนอย่างดี ทั้งโซนจัดแสดงผลงานกลางแจ้ง โซนเวิร์กชอปที่แสดงขั้นตอนการเชื่อมประกอบเหล็ก และโซนจำหน่ายของที่ระลึกที่ทำจากเศษเหล็กขนาดเล็ก นอกจากนี้ยังมีบริการคาเฟ่ที่ตกแต่งด้วยสไตล์อินดัสเทรียลให้เข้ากับบรรยากาศ พร้อมเมนูเครื่องดื่มและเบเกอรี่ที่เป็นเอกลักษณ์ บ้านหุ่นเหล็กเปิดให้เข้าชมทุกวันตั้งแต่เวลา 09.00–17.00 น. โดยถือเป็นจุดพักรถและแหล่งท่องเที่ยวที่ได้รับความนิยมอย่างมากสำหรับครอบครัวและผู้ที่ชื่นชอบงานศิลปะแนวโมเดิร์น
+    </div>
+</div>
+
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="banhunlek.jpg" class="gallery-img active">
+            <img src="banhunlek1.jpg" class="gallery-img">
+            <img src="banhunlek2.jpg" class="gallery-img">
+            <img src="banhunlek3.jpg" class="gallery-img">
+            <img src="banhunlek4.jpg" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=บ้านหุ่นเหล็ก+อ่างทอง&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    © 2026 เที่ยวอ่างทอง
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+
+</body>
+</html>

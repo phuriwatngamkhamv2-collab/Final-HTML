@@ -1,0 +1,573 @@
+/* =====================
+   RESET & BASE
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Prompt", sans-serif;
+}
+
+body {
+    background: #fafafa; /* เน้นความสะอาดตาจากชุดที่ 2 */
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+/* =====================
+   HEADER (HERO SECTION)
+===================== */
+header {
+    background: linear-gradient(180deg, #fff8ec, #ffffff);
+    padding: 70px 20px 50px;
+    text-align: center;
+    border-bottom: 1px solid #f0d48a;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.03);
+}
+
+header h1 {
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: #b8891a;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #777;
+    font-size: 0.95rem;
+}
+
+/* เส้นตกแต่งใต้ Header */
+header::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: #e2b84d;
+    margin: 25px auto 0;
+    border-radius: 99px;
+}
+
+/* =====================
+   NAV (Pill Buttons)
+===================== */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 35px;
+    padding: 10px;
+}
+
+nav a {
+    padding: 10px 22px;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid #f0d48a;
+    font-size: 0.9rem;
+    color: #9a7414;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+nav a:hover {
+    background: #f9e7b0;
+    transform: translateY(-2px);
+    color: #c7921e;
+}
+
+/* =====================
+   SECTION WRAPPER
+===================== */
+section {
+
+    background: rgba(255,255,255,0.6);
+
+    border-radius: 24px;
+
+    padding: 40px 30px;
+
+}
+
+/* หัวข้อ section */
+section h2 {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.4rem;
+    color: #b8891a;
+    background: #fff;
+    padding: 10px 24px;
+    border-radius: 999px;
+    border: 1px solid #f0d48a;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+/* เส้นใต้หัวข้อ */
+.section-line {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, #f0d48a, transparent);
+    margin-bottom: 30px;
+}
+
+/* =====================
+   PLACES GRID & CARD
+===================== */
+.places-list {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+
+    gap: 28px;
+
+}
+
+.place-card {
+
+    background: #fff;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+    transition: transform .25s ease, box-shadow .25s ease;
+
+    cursor: pointer;
+
+}
+
+
+
+.place-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+
+        to bottom,
+
+        transparent 60%,
+
+        rgba(0,0,0,0.05)
+
+    );
+
+    opacity: 0;
+
+    transition: .3s;
+
+}
+
+
+
+.place-card:hover::before {
+
+    opacity: 1;
+
+}
+
+
+
+
+
+.place-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 18px 35px rgba(0,0,0,0.12);
+
+}
+
+.place-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.place-content {
+    padding: 20px;
+}
+
+.place-content h3 {
+    color: #b8891a;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.place-desc {
+    font-size: 0.9rem;
+    color: #666;
+    max-height: 3.6em;
+    overflow: hidden;
+}
+
+.place-extra {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px dashed #f0d48a;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+/* =====================
+   DETAIL PAGE
+===================== */
+.detail-container {
+
+    max-width: 900px;
+
+    margin: auto;
+
+}
+
+
+
+.detail-title {
+
+    font-size: 2rem;
+
+    color: #c7921e;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.detail-video iframe {
+
+    width: 100%;
+
+    height: 420px;
+
+    border-radius: 16px;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+.detail-desc {
+
+    margin-bottom: 30px;
+
+    font-size: 1.2rem;
+
+}
+
+.detail-card {
+    background: #fff8e7;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    border: 1px solid #f0d48a;
+}
+
+/* =====================
+   GALLERY
+===================== */
+.detail-gallery {
+    position: relative;
+    max-width: 700px;
+    margin: auto;
+}
+
+.gallery-img {
+    width: 100%;
+    display: none;
+}
+
+.gallery-img.active {
+    display: block;
+}
+
+.gallery-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 50%;
+    user-select: none;
+}
+
+.arrow-left {
+    left: 10px;
+}
+
+.arrow-right {
+    right: 10px;
+}
+
+
+/* =====================
+   MARQUEE
+===================== */
+.marquee-box {
+    background: #fff9e6;
+    border: 1px solid #f1d27a;
+    border-radius: 12px;
+    padding: 10px 0;
+    margin: 20px auto 30px;
+    overflow: hidden;
+}
+
+.marquee-text {
+    white-space: nowrap;
+    display: inline-block;
+    padding-left: 100%;
+    animation: marquee 15s linear infinite;
+    color: #a87500;
+    font-size: 0.95rem;
+}
+
+@keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+/* =====================
+   DETAIL PAGE – NEW LAYOUT
+===================== */
+.detail-page {
+    max-width: 920px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* กล่องหลัก */
+.detail-box {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 35px;
+    margin-bottom: 40px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    border: 1px solid #f0d48a;
+}
+
+/* HERO */
+.detail-hero {
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.detail-hero h1 {
+    font-size: 2.2rem;
+    color: #b8891a;
+}
+
+.detail-hero p {
+    margin-top: 8px;
+    font-size: 0.95rem;
+    color: #777;
+}
+
+/* เส้นใต้ hero */
+.detail-hero::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 3px;
+    background: #e2b84d;
+    margin: 22px auto 0;
+    border-radius: 99px;
+}
+
+/* หัวข้อย่อย */
+.detail-section-title {
+    font-size: 1.4rem;
+    color: #b8891a;
+    margin-bottom: 20px;
+    display: inline-block;
+    padding-left: 14px;
+    border-left: 5px solid #e2b84d;
+}
+
+/* วิดีโอ */
+.detail-video iframe {
+    width: 100%;
+    height: 420px;
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* คำอธิบาย */
+.detail-desc {
+    margin-top: 25px;
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* GALLERY */
+.detail-gallery {
+    position: relative;
+    margin-top: 10px;
+}
+
+.detail-gallery img {
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* MAP */
+.detail-map iframe {
+    width: 100%;
+    height: 360px;
+    border-radius: 18px;
+    border: none;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+
+
+
+/* =====================
+   MAP
+===================== */
+.map-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 16px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.map-card iframe {
+    width: 100%;
+    height: 420px;
+    border: none;
+    border-radius: 14px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #fff;
+    color: #888;
+    font-size: 0.85rem;
+    border-top: 1px solid #eee;
+    margin-top: 60px;
+}
+
+.section-title {
+    font-size: 1.9rem;
+    font-weight: 600;
+    color: #c8891e;          /* โทนทอง */
+    text-align: center;
+    margin: 60px 0 25px;
+    position: relative;
+}
+
+/* เส้นตกแต่งใต้หัวข้อ */
+.section-title::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 3px;
+    background-color: #f1b24a;
+    margin: 12px auto 0;
+    border-radius: 10px;
+}
+
+.info-section {
+    background-color: #fffaf0;
+    padding: 50px 20px;
+    margin: 50px auto;
+    max-width: 1100px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.info-content {
+    font-size: 1.05rem;   /* ขนาดกำลังดี */
+    line-height: 1.8;
+    color: #444;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.info-section-soft {
+    background-color: #fff8ec;
+    padding: 40px 20px;
+    margin: 40px auto 60px;
+    max-width: 900px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.info-lead {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.editorial-section {
+    max-width: 800px;
+    margin: 70px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.section-tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    color: #c48b2c;
+    margin-bottom: 12px;
+}
+
+.editorial-title {
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.editorial-text {
+    font-size: 1.05rem;
+    line-height: 2;
+    color: #555;
+}
+
+
+/* =====================
+   MOBILE
+===================== */
+/* MOBILE */
+@media (max-width: 768px) {
+    .detail-video iframe {
+        height: 240px;
+    }
+
+    .detail-hero h1 {
+        font-size: 1.8rem;
+    }
+}

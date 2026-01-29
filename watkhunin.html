@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>วัดขุนอินทประมูล | เที่ยวอ่างทอง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวอ่างทอง</h1>
+    <p>เมืองพระใหญ่ ศิลปวัฒนธรรม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>วัดขุนอินทประมูล</h1>
+        <p>📍ตำบลอินทประมูล อำเภอโพธิ์ทอง</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/WF1BxWe-_Fc?si=z5as5aRG6XdlNeV_"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <div class="detail-box">
+    <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+    <div class="detail-desc">
+        วัดขุนอินทประมูล ตั้งอยู่ในอำเภอโพธิ์ทอง จังหวัดอ่างทอง เป็นวัดเก่าแก่ที่สร้างขึ้นตั้งแต่สมัยสุโขทัย ซึ่งเป็นที่ประดิษฐาน พระพุทธไสยาสน์ที่ใหญ่และยาวที่สุดในประเทศไทย มีความยาวถึง 50 เมตร โดยองค์พระพุทธรูปมีพุทธลักษณะงดงามและมีใบหน้าที่เปี่ยมด้วยความเมตตา เดิมประดิษฐานอยู่ในวิหารแต่หลังจากการล่วงเลยของเวลาทำให้อาคารหักพังไป ปัจจุบันองค์พระจึงประดิษฐานอยู่กลางแจ้งท่ามกลางซากปรักหักพังของเสาวิหารเดิมที่ยังคงความขรึมขลัง อีกหนึ่งจุดเด่นสำคัญคือ พระอุโบสถไฮเทค ซึ่งเป็นอาคาร 3 ชั้นที่มีการติดตั้งสิ่งอำนวยความสะดวกทันสมัยอย่างลิฟต์และบันไดเลื่อนเพื่ออำนวยความสะดวกแก่ผู้สูงอายุ ภายในตกแต่งด้วยจิตรกรรมฝาผนังฝีมือประณีตและประดิษฐานพระพุทธรูปศักดิ์สิทธิ์หลายองค์ บริเวณรอบวัดยังมีโบราณสถานสำคัญอย่างศาลาโถงและรูปปั้นของขุนอินทประมูล ผู้สร้างวัดตามตำนานที่มีประวัติอันน่าสนใจ เปิดให้เข้าชมและสักการะได้ทุกวันตั้งแต่เวลา 08.00–17.00 น.
+    </div>
+</div>
+
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="วัดขุนอินทประมูล1.png" class="gallery-img active">
+            <img src="วัดขุนอินทประมูล2.png" class="gallery-img">
+            <img src="วัดขุนอินทประมูล3.png" class="gallery-img">
+            <img src="วัดขุนอินทประมูล4.png" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=วัดขุนอินทประมูล&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    © 2026 เที่ยวอ่างทอง
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+
+</body>
+</html>

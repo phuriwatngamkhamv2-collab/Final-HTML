@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>วัดป่าโมกวรวิหาร | เที่ยวอ่างทอง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวอ่างทอง</h1>
+    <p>เมืองพระใหญ่ ศิลปวัฒนธรรม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>วัดป่าโมกวรวิหาร</h1>
+        <p>📍ตำบลป่าโมก อำเภอป่าโมก</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/c-JLqEJ8v5w?si=DCzraHmAgfFPWfLX"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <div class="detail-box">
+    <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+    <div class="detail-desc">
+            วัดป่าโมกวรวิหาร เป็นพระอารามหลวงชั้นวรวิหาร ตั้งอยู่ริมฝั่งแม่น้ำเจ้าพระยาในอำเภอป่าโมก จังหวัดอ่างทอง มีประวัติเก่าแก่สันนิษฐานว่าสร้างขึ้นในสมัยอยุธยาตอนต้น สิ่งศักดิ์สิทธิ์ที่เป็นจุดเด่นคือ พระพุทธไสยาสน์ (พระนอน) ที่มีความยาวถึง 22.58 เมตร มีพุทธลักษณะที่งดงามที่สุดองค์หนึ่งในประเทศไทย โดยเป็นศิลปะสมัยอยุธยาที่ได้รับอิทธิพลจากสุโขทัย องค์พระประดิษฐานอยู่ในวิหารทรงโรงที่มีสถาปัตยกรรมแบบอยุธยาแท้ มีความสำคัญทางประวัติศาสตร์ในฐานะที่สมเด็จพระนเรศวรมหาราชเคยเสด็จมานมัสการและทำพิธีเหยียบชิงชัยก่อนยกทัพไปรบกับพระมหาอุปราชา นอกจากนี้ยังมีตำนาน พระนอนพูดได้ ซึ่งปรากฏในศิลาจารึกเล่าถึงเหตุการณ์พัศดีและพระมหาเถระได้ยินเสียงพูดจากองค์พระในช่วงที่เกิดโรคระบาด ภายในบริเวณวัดยังประกอบด้วยพระวิหารเขียนที่ตกแต่งด้วยลวดลายประณีตและหมู่กุฏิเรือนไทยโบราณที่ยังคงสภาพสมบูรณ์ เปิดให้เข้าชมและกราบสักการะได้ทุกวันตั้งแต่เวลา 08.00–17.00 น.
+    </div>
+</div>
+
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="วัดป่าโมกวรวิหาร1.png" class="gallery-img active">
+            <img src="วัดป่าโมกวรวิหาร2.png" class="gallery-img">
+            <img src="วัดป่าโมกวรวิหาร3.png" class="gallery-img">
+            <img src="วัดป่าโมกวรวิหาร4.png" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=วัดป่าโมกวรวิหาร&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    © 2026 เที่ยวอ่างทอง
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+
+</body>
+</html>

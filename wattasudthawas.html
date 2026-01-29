@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>วัดท่าสุทธาวาส | เที่ยวอ่างทอง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวอ่างทอง</h1>
+    <p>เมืองพระใหญ่ ศิลปวัฒนธรรม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>วัดท่าสุทธาวาส</h1>
+        <p>📍ตำบลบางเสด็จ อำเภอป่าโมก</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/u4BwcT1yKNA?si=afP8WGeny"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <div class="detail-box">
+    <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+    <div class="detail-desc">
+        วัดท่าสุทธาวาส ตั้งอยู่ที่ตำบลบางเสด็จ อำเภอป่าโมก จังหวัดอ่างทอง เป็นวัดเก่าแก่โบราณที่สร้างขึ้นในสมัยอยุธยาตอนต้นและมีความสำคัญในทางประวัติศาสตร์ เนื่องจากเคยเป็นเส้นทางเดินทัพและที่พักทัพของสมเด็จพระนเรศวรมหาราชและสมเด็จพระเอกาทศรถในสมัยสงครามกับพม่า จุดเด่นสำคัญของวัดคือ พระอุโบสถ ที่ได้รับพระมหากรุณาธิคุณจากสมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี ทรงรับไว้ในพระราชูปถัมภ์และทรงวาดจิตรกรรมฝาผนังร่วมกับศิลปินจากกองช่างสิบหมู่ ภายในแสดงเรื่องราวเกี่ยวกับพระมหาชนก ประวัติศาสตร์กรุงศรีอยุธยา ตลอดจนวิถีชีวิตพื้นบ้านและพรรณไม้ไทยที่มีความประณีตงดงามเป็นอย่างมาก นอกจากนี้บริเวณวัดยังเป็นที่ประดิษฐานพระบรมราชานุสาวรีย์ของสมเด็จพระนเรศวรมหาราชและสมเด็จพระเอกาทศรถเพื่อระลึกถึงเหตุการณ์ครั้งสำคัญในอดีต พื้นที่รอบวัดมีความร่มรื่นเนื่องจากตั้งอยู่ริมฝั่งแม่น้ำเจ้าพระยา และเป็นที่ตั้งเดียวกับศูนย์ตุ๊กตาชาววังบ้านบางเสด็จ ทำให้เป็นแหล่งท่องเที่ยวเชิงประวัติศาสตร์และวัฒนธรรมที่สามารถเดินเที่ยวชมได้ต่อเนื่องกันในจุดเดียว
+    </div>
+</div>
+
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="วัดท่าสุทธาวาส.jpeg" class="gallery-img active">
+            <img src="วัดท่าสุทธาวาส1.jpeg" class="gallery-img">
+            <img src="วัดท่าสุทธาวาส2.jpeg" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=วัดท่าสุทธาวาส&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    © 2026 เที่ยวอ่างทอง
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+
+</body>
+</html>

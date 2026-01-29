@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>วัดสังกระต่าย | เที่ยวอ่างทอง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวอ่างทอง</h1>
+    <p>เมืองพระใหญ่ ศิลปวัฒนธรรม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>วัดสังกระต่าย</h1>
+        <p>📍ตำบลศาลาแดง อำเภอเมืองอ่างทอง</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/Y0C2df_Ygns?si=sqXBm4174583uSs7"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <div class="detail-box">
+    <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+    <div class="detail-desc">
+            วัดสังกระต่าย ตั้งอยู่ในตำบลศาลาแดง อำเภอเมืองอ่างทอง เป็นวัดร้างเก่าแก่ที่มีอายุมากกว่า 400 ปี สันนิษฐานว่าสร้างขึ้นตั้งแต่สมัยกรุงศรีอยุธยาตอนกลาง ไฮไลต์ที่น่ามหัศจรรย์คือ โบสถ์ปรกโพธิ์ ซึ่งเป็นพระอุโบสถเก่าที่ไม่มีหลังคา แต่ผนังทั้งสี่ด้านยังคงทรงตัวอยู่ได้ด้วยรากของต้นโพธิ์ขนาดใหญ่ 4 ต้นที่ขึ้นปกคลุมและยึดเหนี่ยวโครงสร้างอิฐเอาไว้รอบด้านอย่างแน่นหนา ภายในโบสถ์แบ่งออกเป็น 3 ห้อง โดยห้องกลางประดิษฐานพระประธานคือ หลวงพ่อวันดี พร้อมด้วยหลวงพ่อศรีและหลวงพ่อสุข ส่วนห้องซ้ายประดิษฐาน หลวงพ่อแก่น และห้องขวาเป็นที่ตั้งของรูปปั้นปู่โสมและพญานาค บรรยากาศภายในมีความร่มเย็นและขรึมขลังจากร่มเงาของแมกไม้ที่ทำหน้าที่แทนหลังคาธรรมชาติ วัดแห่งนี้ได้รับการขึ้นทะเบียนเป็นโบราณสถานโดยกรมศิลปากร และต้นโพธิ์ที่นี่ได้รับการประกาศให้เป็น "รุกข มรดกของแผ่นดิน" ซึ่งสะท้อนถึงความลงตัวระหว่างธรรมชาติและสถาปัตยกรรมโบราณที่หาชมได้ยาก เปิดให้เข้าชมทุกวันตั้งแต่เวลา 08.00–17.00 น.
+    </div>
+</div>
+
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="วัดสังกระต่าย1.jpg" class="gallery-img active">
+            <img src="วัดสังกระต่าย2.jpg" class="gallery-img">
+            <img src="วัดสังกระต่าย3.jpg" class="gallery-img">
+            <img src="วัดสังกระต่าย4.jpg" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=วัดสังกระต่าย&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    © 2026 เที่ยวอ่างทอง
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+
+</body>
+</html>
